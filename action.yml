@@ -31,5 +31,5 @@ inputs:
     description: 'Public topic IDs to filter selection. If multiple, comma-separated'
     required: false
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'index.js'
